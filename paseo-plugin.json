@@ -1,0 +1,6 @@
+{
+  "id": "paseo-cf-links",
+  "name": "Cloudflare + GitHub links",
+  "description": "Shows each workspace's Cloudflare URL (from wrangler config) and GitHub repo as a header menu and a sidebar badge.",
+  "requirements": { "paseo": ">=0.18.2" }
+}
